@@ -1,0 +1,43 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 24px 24px 32px;
+}
+
+.home-logo {
+  display: block;
+  width: min(200vw, 1500px);
+  max-width: 100%;
+  height: auto;
+  margin: 16px auto 8px;
+  padding: 0 8px; /* keep away from edges */
+}
+
+.button {
+  border: none;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  display: block;
+  width: min(60vw, 420px);
+  max-width: 100%;
+  transition: transform 150ms ease, filter 150ms ease;
+}
+
+.button img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.button:hover {
+  transform: translateY(-2px) scale(1.01);
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.35));
+}
+
+.button:active {
+  transform: translateY(0) scale(1.005);
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.3));
+}

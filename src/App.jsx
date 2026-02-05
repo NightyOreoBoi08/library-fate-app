@@ -1,18 +1,24 @@
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
 // Using the full path to the file inside the folder
 import HomePage from './pages/HomePage/HomePage';
-import PetPage from './pages/PetPage/PetPage';
-import PetSelection from './pages/PetSelection/PetSelection';
+import StudyPage from './pages/PetPage/StudyPage';
+import BookSelection from './pages/BookSelection/BookSelection';
 import { PetProvider } from './context/PetContext';
 
 function App() {
+  const location = useLocation();
+
   return (
     <PetProvider>
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path="/select" element={<PetSelection />} />
-        <Route path="/pet" element={<PetPage />} />
-      </Routes>
+      <div className="page-flip-container">
+        <div key={location.pathname} className="page-flip">
+          <Routes location={location}>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/select" element={<BookSelection />} />
+            <Route path="/study" element={<StudyPage />} />
+          </Routes>
+        </div>
+      </div>
     </PetProvider>
   );
 }

@@ -1,20 +1,31 @@
 import { Link } from 'react-router-dom';
+import pcLogo from '../../assets/PCLOGO.png';
+import selectButton from '../../assets/SelectButton.png';
+import readButton from '../../assets/ReadButton.png';
+import './home-page.css';
 
 function Home() {
-    return (
-        <div>
-            <h1>Home</h1>
+  return (
+    <div className="home-container">
+      <img
+        src={pcLogo}
+        alt="PC Logo"
+        className="home-logo"
+      />
 
-            <Link to="/pet">
-                <button className="button">Go to Pet</button>
-            </Link>
+      <Link to="/study">
+        <button className="button" aria-label="Go to Pet">
+          <img src={readButton} alt="Go to Pet" />
+        </button>
+      </Link>
 
-            <Link to="/select">
-                <button className="button">Go to Pet Selection</button>
-            </Link>
-
-        </div>
-    )
+      <Link to="/select">
+        <button className="button" aria-label="Go to Pet Selection">
+          <img src={selectButton} alt="Go to Pet Selection" />
+        </button>
+      </Link>
+    </div>
+  );
 }
 
 export default Home;
