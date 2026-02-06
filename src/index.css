@@ -16,6 +16,9 @@ body {
   background-size: cover, cover, cover;
   background-attachment: fixed, fixed, fixed;
   background-color: #000; /* fallback while GIF loads */
+
+  /* Global cursor style */
+  cursor: url('../assets/MouseCursor1.png'), auto;
 }
 
 #root {
@@ -52,4 +55,14 @@ body {
     transform: rotateY(0deg);
     filter: brightness(1);
   }
+}
+
+/* Change cursor on hover over buttons */
+button:hover {
+  cursor: url('../assets/MouseCursor3.png'), auto;
+}
+
+/* Change cursor on active (click) state */
+button:active {
+  cursor: url('../assets/MouseCursor3.png'), auto;
 }
